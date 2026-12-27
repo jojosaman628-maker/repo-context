@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-context"
+version = "0.1.0"
+description = "Pack a repository into one LLM-ready Markdown file"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "jojosaman628-maker"}]
+
+[project.urls]
+Homepage = "https://github.com/jojosaman628-maker/repo-context"
+Repository = "https://github.com/jojosaman628-maker/repo-context"
+Issues = "https://github.com/jojosaman628-maker/repo-context/issues"
+
+[project.optional-dependencies]
+tokens = ["tiktoken"]
+
+[project.scripts]
+repo-context = "repo_context.cli:main"
+
+[tool.setuptools]
+packages = ["repo_context"]
